@@ -1,7 +1,7 @@
 # chess_tilt
 Question: after losing a game, do players perform worse in their next one, beyond what rating, opponent strength, fatigue, and plain chance explain?
 
-Short answer: [One sentence with your headline number and caveat, e.g. "Players scored about X Elo points below expectation right after a loss, compared with right after a win, a small effect that is consistent across players but weakens under the strictest controls."]
+Short answer: Player's performance are generally 1.5% weaker after loss compared to after a win. 
 
 This is observational data. The results show an association between a previous loss and a lower next-game performance, not proof that losing causes worse play.
 

@@ -21,7 +21,7 @@ Method
 Outcome: resid = score - expected, where score is 1/0.5/0 for win/draw/loss and expected = 1 / (1 + 10^((opp_rating - own_rating)/400)). This removes opponent strength: 0 means "performed exactly as the ratings predicted".
 Treatment: the result of the previous game in the same session (loss vs win), plus loss-streak length.
 Within-player comparison: player fixed effects, so each player is compared only with themselves.
-Inference: standard errors clustered by player, a player-level bootstrap, and two-sided t tests on per-player gaps.
+Inference: Player-level bootstrap, and two-sided t tests on per-player gaps.
 
 Limitations
 Not causal. Players quit sessions more often after a loss, so post-loss games are partly self-selected.

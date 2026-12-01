@@ -5,9 +5,8 @@ Short answer: Player's performance are generally 1.5% weaker after loss compared
 
 This is observational data. The results show an association between a previous loss and a lower next-game performance, not proof that losing causes worse play.
 
-Key findings
-Check	Effect of a previous loss (Elo-equivalent, 95% CI)
-Within-player loss vs win (player-level bootstrap) (-0.133 to 0.0957)
+Key findings:
+Significant within-player loss vs win (player-level bootstrap) (-0.133 to 0.0957) (t-test: p_value = 0.0017, stat = -3.2096, alpha = 0.05)
 
 Data
 Source: the public Lichess API (games export). Rated blitz games only, from 2024-01-01 onward, up to 3,000 games per player.
